@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1773231015325,
+    "title": "Project web",
+    "description": "membuat website e-comerce",
+    "status": "pending"
+  },
+  {
+    "id": 1773231045303,
+    "title": "PABP",
+    "description": "Laporan UTS",
+    "status": "done"
+  },
+  {
+    "id": 1773231074761,
+    "title": "Strategi Algoritma",
+    "description": "Laporan praktikum 5",
+    "status": "done"
+  },
+  {
+    "id": 1773236508116,
+    "title": "Analisis Numerik",
+    "description": "tugas 2",
+    "status": "done"
+  },
+  {
+    "id": 1773305054171,
+    "title": "Jaringan Komputer",
+    "description": "laprak 2",
+    "status": "done"
+  },
+  {
+    "id": 1773353165147,
+    "title": "Belajar Vibe Coding",
+    "description": "Minimal 30 menit satu hari",
+    "status": "pending"
+  },
+  {
+    "id": 1773355665399,
+    "title": "PABP",
+    "description": "Laporan UTS & Video demo",
+    "status": "pending"
+  },
+  {
+    "id": 1773356070131,
+    "title": "UTS PABP",
+    "description": "Mengerjakan backend",
+    "status": "pending"
+  },
+  {
+    "id": 1773358334158,
+    "title": "UTS PABP",
+    "description": "Mengerjakan backend",
+    "status": "pending"
+  },
+  {
+    "id": 1773359012117,
+    "title": "p",
+    "description": "tes",
+    "status": "pending"
+  },
+  {
+    "id": 1773361100134,
+    "title": "tes",
+    "description": "tes",
+    "status": "pending"
+  },
+  {
+    "id": 1773388064537,
+    "title": "PABP",
+    "description": "membuat sebuah website umkm",
+    "status": "done"
+  }
+]
